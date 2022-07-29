@@ -12,8 +12,10 @@
 
 •	Press the run button.  
 •	
-<img width="468" alt="image" src="https://user-images.githubusercontent.com/66754143/181859996-9ce15da4-c4c5-4976-ac95-612c108f1f3f.png">
+<img width="514" alt="image" src="https://user-images.githubusercontent.com/66754143/181859977-db464df0-8ea6-42cc-8608-81905ee16de1.png">
+
 
 •	**None** won’t print in the output this time.  
 •	
-<img width="514" alt="image" src="https://user-images.githubusercontent.com/66754143/181859977-db464df0-8ea6-42cc-8608-81905ee16de1.png">
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/66754143/181859996-9ce15da4-c4c5-4976-ac95-612c108f1f3f.png">
+
