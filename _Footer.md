@@ -1,4 +1,4 @@
-I documented these solutions for Python here.  
+I documented solutions for Python here.  
 
 Please reach out to me on LinkedIn if you have any questions or suggestions: [https://www.linkedin.com/in/vicphandevops/](https://www.linkedin.com/in/vicphandevops/)
 
