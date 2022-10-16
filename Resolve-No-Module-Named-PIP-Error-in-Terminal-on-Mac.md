@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/196057882-65ac5936-cc0b-4686-8181-3d90fd8527be.png)
 
 
-•	If PIP3 is installed, then type `ls -s /usr/local/bin/pip3 /usr/local/bin/pi`p and press the “return” key to create a symbolic link between PIP3 and PIP.  
+•	If PIP3 is installed, then type `ln -s /usr/local/bin/pip3 /usr/local/bin/pi`p and press the “return” key to create a symbolic link between PIP3 and PIP.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/196057889-34cb9a1e-764e-4318-8b5f-857033419531.png)
 
@@ -19,7 +19,7 @@
 
 
 
-•	Press the up arrow key twice to recall `ls -s /usr/local/bin/pip3 /usr/local/bin/pip` and press the “return” key to create a symbolic link between PIP3 and PIP.  
+•	Press the up arrow key twice to recall `ln -s /usr/local/bin/pip3 /usr/local/bin/pip` and press the “return” key to create a symbolic link between PIP3 and PIP.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/196057910-2906c0ec-fb33-42ab-b90d-c10082083714.png)
 
