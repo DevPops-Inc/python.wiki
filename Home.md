@@ -1,3 +1,3 @@
 I documented confirmed solutions for Python here.  
 
-![zchaos  monkeying around](https://github.com/VicPhanDevOps/python/assets/66754143/608bbe54-aeeb-468c-9904-d9a7889f1f60)
+![GitHub Chaos Monkey](https://github.com/VicPhanDevOps/python/assets/66754143/21ca5603-1cd0-4a0a-923c-e2311ec3ebf8)
