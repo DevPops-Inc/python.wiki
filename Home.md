@@ -1,3 +1,3 @@
 I documented confirmed solutions for Python here.  
 
-![GitHub Chaos Monkey](https://github.com/VicPhanDevOps/python/assets/66754143/21ca5603-1cd0-4a0a-923c-e2311ec3ebf8)
+<img width="400" height="600" alt="Chaos Monkey" src="https://github.com/user-attachments/assets/f1eb73bd-e57b-4a1e-a382-85c9c929bbf6" />
